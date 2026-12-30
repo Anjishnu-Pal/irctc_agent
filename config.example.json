@@ -1,0 +1,41 @@
+{
+  "auth": {
+    "username": "${IRCTC_USERNAME}",
+    "password": "${IRCTC_PASSWORD}"
+  },
+  "journey": {
+    "from_station_code": "NDLS",
+    "to_station_code": "HWH",
+    "journey_date": "15/02/2027",
+    "quota": "GENERAL",
+    "train_number": "12302",
+    "travel_class": "3A",
+    "target_window_open_ist": "IMMEDIATE"
+  },
+  "passengers": [
+    {
+      "master_list_name": "EXACT SAVED NAME",
+      "seat_preference": "LB"
+    }
+  ],
+  "payment": {
+    "method": "BHIM_UPI_QR",
+    "preferred_qr_gateway": "IRCTC_IPAY_OR_PAYTM_UPI_QR"
+  },
+  "rules": {
+    "allow_wl": false,
+    "allow_rac": false,
+    "require_all_confirmed": true,
+    "auto_upgradation": true
+  },
+  "monitoring": {
+    "heartbeat_interval_sec": 3,
+    "stuck_spinner_timeout_sec": 7,
+    "page_load_timeout_sec": 12,
+    "selector_timeout_sec": 5,
+    "min_passenger_dwell_sec": 5,
+    "max_passenger_dwell_sec": 6,
+    "pnr_timeout_sec": 300,
+    "alert_channel": "CONSOLE + DESKTOP_NOTIFICATION + SOUND"
+  }
+}

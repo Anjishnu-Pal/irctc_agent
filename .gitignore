@@ -1,0 +1,10 @@
+.env
+config.json
+chrome_profile/
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+chrome_profile_patchright/
+tickets/

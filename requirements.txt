@@ -1,0 +1,5 @@
+patchright>=1.66.1
+python-dotenv>=1.0.1
+rich>=13.9.0
+plyer>=2.1.0
+pytest>=8.3.0

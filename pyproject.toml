@@ -1,0 +1,20 @@
+[project]
+name = "irctc-agent"
+version = "0.1.0"
+description = "Deterministic FSM human-in-the-loop Playwright booking orchestrator for personal IRCTC use."
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.49.0",
+    "python-dotenv>=1.0.1",
+    "rich>=13.9.0",
+    "plyer>=2.1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3.0"]
+
+[project.scripts]
+irctc-agent = "main:cli"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
